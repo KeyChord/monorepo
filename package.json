@@ -1,0 +1,7 @@
+{
+  "name": "@keychord/monorepo",
+  "packageManager": "pnpm@10.33.0",
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
